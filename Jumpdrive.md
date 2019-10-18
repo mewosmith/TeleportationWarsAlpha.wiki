@@ -2,3 +2,6 @@ L and XL ships with jumpdrive software spend a number of fieldcoils based on dis
 
 TODO:
 - [ ] add software to ships and activate the software check in move.generic
+- [ ] balance fuel cost
+- [ ] use jump library to play the jump effects
+- [ ] handle the type issue in the jump library
