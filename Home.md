@@ -1,3 +1,4 @@
-[JUMPDRIVE](https://github.com/mewosmith/TeleportationWarsAlpha/wiki/JumpWarpDrivce)Welcome to the TeleportationWarsAlpha wiki!
+# Features
+These are all TODO in some form:
 
-# Jumpdrive 
+[Jumpdrive] (https://github.com/mewosmith/TeleportationWarsAlpha/wiki/JumpWarpDrivce) 
