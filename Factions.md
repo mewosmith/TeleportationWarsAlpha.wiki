@@ -1,0 +1,5 @@
+- pirates are locked at -1 in relation to the other factions and own a lot of the space we created
+- traders have random relations and are subdivided by ability to own sectors or not
+- mercenaries also have random relations but do not own sectors
+- scavengers are like semi-friendly pirates
+- a few, like khaakpox, don't really fit into any mold.
