@@ -1,7 +1,7 @@
 
 (2.9) Drops now correlate to information or rewards available from a module.  
 
-|REWARD TYPE|Sectors|Stations|Ships|Blueprints|Eqmods|Lockboxes|
+|TYPE|Sectors|Stations|Ships|Blueprints|Eqmods|Lockboxes|
 |---|---|---|---|---|---|---|
 |reveal|reveal||||reveal|
 |reward|||reward|reward||
