@@ -4,7 +4,7 @@
 - scavengers are like semi-friendly pirates
 - a few, like khaakpox, don't really fit into any mold.
 
-We skipped a few factions from X-Orgs but have left it in the repo and here for posterity
+We skipped a few factions from X-Orgs but have left it in the repo and here for posterity:
 
 Argon
 		The Argon are descended from humans who began colonizing the universe after the discovery of the Jumpgate technology.
