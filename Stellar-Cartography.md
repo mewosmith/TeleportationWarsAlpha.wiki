@@ -1,11 +1,12 @@
 
 (2.9) Drops now correlate to information or rewards available from a module.  
 
-|TYPE|Sectors|Stations|Ships|Blueprints|Eqmods|Lockboxes|
-|---|---|---|---|---|---|---|
-|reveal|reveal||||reveal|
-|reward|||reward|reward||
-|create|||create|||
+|TYPE  |Sectors|Stations|Ships |Blueprints|Eqmods|Lockboxes|
+|------|-------|--------|------|----------|------|---------|
+|REVEAL|reveal |        |      |          |reveal|reveal   |
+|REWARD|       |        |reward|reward    |      |         |
+|CREATE|       |        |create|          |      |         |
+|CREATE|       |        |create|          |      |         |
 
 TODO:  
 
