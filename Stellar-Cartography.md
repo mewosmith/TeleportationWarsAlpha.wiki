@@ -5,7 +5,7 @@
 |---|---|---|---|---|---|---|
 |reveal|reveal||||reveal|
 |reward|||reward|reward||
-|reveal|reveal|create|reward|reward|reveal|
+|create|||create|||
 
 TODO:  
 
