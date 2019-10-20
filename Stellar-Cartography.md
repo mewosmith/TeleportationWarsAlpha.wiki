@@ -3,10 +3,10 @@
 
 |TYPE  |Sectors|Stations|Ships |Blueprints|Eqmods|Lockboxes|
 |------|-------|--------|------|----------|------|---------|
-|REVEAL|reveal |        |      |          |reveal|reveal   |
+|REVEAL|reveal |reveal  |      |          |reveal|reveal   |
 |REWARD|       |        |reward|reward    |      |         |
 |CREATE|       |        |create|          |      |         |
-|CREATE|       |        |create|          |      |         |
+|Pedia |pedia  |pedia   |pedia |pedia     |pedia |pedia    |
 
 TODO:  
 
